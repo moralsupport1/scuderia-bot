@@ -1,6 +1,6 @@
 # Privacy Policy — Scuderia Bot
 
-Last updated: 12 August 2026
+Last updated: 13 August 2026
 
 Scuderia Bot ("the app") is a Reddit Developer Platform app that posts and manages
 race-weekend discussion threads on a subreddit. This policy explains what the app stores
@@ -41,6 +41,19 @@ The app reads only:
 It does not read, analyse or store other users' posts, comments or messages, and it takes
 no moderation action against any user or their content.
 
+## Messages the app sends
+
+The app sends Modmail notifications to the moderators of the subreddit it is installed on,
+in two situations only: when Reddit refused to accept a post after three attempts, and when
+a scheduled thread was not posted because the app was not running at the time. These
+messages name the thread and the reason. They contain no information about any user, and
+they are sent to the subreddit's own moderators, not to the developer.
+
+Threads the app posts carry a **Send feedback** link. That link opens a Reddit private
+message addressed to the developer, which the reader may choose to write and send. The app
+does not send it, does not see it, and stores nothing about it - it is an ordinary Reddit
+message, sent by the reader, under Reddit's own terms.
+
 ## What the app sends to third parties
 
 To build a thread the app makes requests to three public APIs:
@@ -62,9 +75,10 @@ threads the app posts.
 - The calendar cache is refreshed regularly and overwritten.
 - The activity log holds only the most recent entries.
 
-Removing the app from a subreddit removes the storage belonging to that installation.
-Posts and comments the app already made remain on Reddit and are managed by the
-subreddit's moderators, exactly like any other post.
+Removing the app from a subreddit stops it storing anything further; the storage belonging
+to that installation is handled by Reddit's Developer Platform. Posts and comments the app
+already made remain on Reddit and are managed by the subreddit's moderators, exactly like
+any other post.
 
 ## Analytics, advertising and sharing
 

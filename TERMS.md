@@ -1,6 +1,6 @@
 # Terms & Conditions — Scuderia Bot
 
-Last updated: 12 August 2026
+Last updated: 13 August 2026
 
 These terms apply to Scuderia Bot ("the app"), a Reddit Developer Platform app that posts
 and manages race-weekend discussion threads. By installing the app on a subreddit you
@@ -12,6 +12,11 @@ Once installed by a moderator, the app posts, pins, flairs, comments on, locks, 
 occasionally deletes discussion threads on that subreddit, on a schedule derived from the
 public Formula 1 calendar. Moderators can trigger, skip, reset or undo any of it from the
 app's menu.
+
+The app also sends Modmail to the subreddit's moderators when a post is refused by Reddit
+or when a scheduled thread was not posted at all. Threads it posts carry a link readers can
+use to message the developer; sending it is the reader's choice and is an ordinary Reddit
+message.
 
 ## 2. Who is responsible for what is posted
 
@@ -34,7 +39,10 @@ for anything that matters beyond a discussion thread.
 
 The app is provided free of charge and with no guarantee of availability. Scheduled
 threads may be late or missing if Reddit's platform, a third-party API, or the app itself
-is unavailable. There is no service level, no uptime commitment and no support obligation.
+is unavailable. A thread whose moment passes while the app is not running is recorded and
+reported to moderators by Modmail rather than posted late, so moderators can decide what to
+do; nothing about this amounts to a commitment that it will be posted. There is no service
+level, no uptime commitment and no support obligation.
 
 ## 5. No warranty
 
